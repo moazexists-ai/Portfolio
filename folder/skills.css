@@ -1,5 +1,5 @@
 body{
-    background-color: red;
+    background-color: #3d84f6;
 }
 header{
     background-color:white;
@@ -30,4 +30,8 @@ header{
 
 .navigation a:hover{
     color:#601cfc;
+}
+
+.java_project a, .dart_project a{
+    text-decoration: none;
 }
