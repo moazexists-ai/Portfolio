@@ -34,4 +34,5 @@ header{
 
 .java_project a, .dart_project a{
     text-decoration: none;
+    color: red;
 }
